@@ -1,0 +1,142 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.3">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1">&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1">&lt;title&gt;Katseye Lyrics&lt;/title&gt;</p>
+<p class="p1">&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>font-family: Arial, sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>background: #111;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.screen {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>display: none;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>height: 100vh;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>overflow-y: auto;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.active {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>display: block;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>h1 {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>padding: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>font-size: 40px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.list {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>padding: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.song {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>background: #222;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>padding: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>margin: 10px 0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>border-radius: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>transition: 0.2s;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.song:hover {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>background: #333;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.lyrics {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>padding: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>font-size: 18px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>line-height: 1.6;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.back {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>margin: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>padding: 10px 20px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>background: white;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>color: black;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>border: none;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>border-radius: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1">&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- MAIN LIST SCREEN --&gt;</p>
+<p class="p1">&lt;div id="menu" class="screen active"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1&gt;Katseye Lyrics&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="list" id="songList"&gt;&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- LYRICS SCREEN --&gt;</p>
+<p class="p1">&lt;div id="lyricsScreen" class="screen"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button class="back" onclick="goBack()"&gt;← Back&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1 id="songTitle"&gt;&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="lyrics" id="lyricsText"&gt;&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1">const songs = [</p>
+<p class="p1"><span class="Apple-converted-space">    </span>"Song 1","Song 2","Song 3","Song 4","Song 5",</p>
+<p class="p1"><span class="Apple-converted-space">    </span>"Song 6","Song 7","Song 8","Song 9","Song 10",</p>
+<p class="p1"><span class="Apple-converted-space">    </span>"Song 11","Song 12","Song 13","Song 14","Song 15",</p>
+<p class="p1"><span class="Apple-converted-space">    </span>"Song 16","Song 17","Song 18","Song 19","Song 20"</p>
+<p class="p1">];</p>
+<p class="p2"><br></p>
+<p class="p1">// Example lyrics (you can replace these)</p>
+<p class="p1">const lyricsData = {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>"Song 1": "These are the lyrics for Song 1...",</p>
+<p class="p1"><span class="Apple-converted-space">    </span>"Song 2": "These are the lyrics for Song 2...",</p>
+<p class="p1"><span class="Apple-converted-space">    </span>"Song 3": "These are the lyrics for Song 3...",</p>
+<p class="p1"><span class="Apple-converted-space">    </span>"Song 4": "These are the lyrics for Song 4...",</p>
+<p class="p1"><span class="Apple-converted-space">    </span>"Song 5": "These are the lyrics for Song 5..."</p>
+<p class="p1">};</p>
+<p class="p2"><br></p>
+<p class="p1">// Generate list</p>
+<p class="p1">const listContainer = document.getElementById("songList");</p>
+<p class="p2"><br></p>
+<p class="p1">songs.forEach(song =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const div = document.createElement("div");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>div.className = "song";</p>
+<p class="p1"><span class="Apple-converted-space">    </span>div.textContent = song;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>div.onclick = () =&gt; openSong(song);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>listContainer.appendChild(div);</p>
+<p class="p1">});</p>
+<p class="p2"><br></p>
+<p class="p1">function openSong(song) {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById("menu").classList.remove("active");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById("lyricsScreen").classList.add("active");</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById("songTitle").textContent = song;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById("lyricsText").textContent =</p>
+<p class="p1"><span class="Apple-converted-space">        </span>lyricsData[song] || "Lyrics not added yet.";</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function goBack() {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById("lyricsScreen").classList.remove("active");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById("menu").classList.add("active");</p>
+<p class="p1">}</p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
